@@ -5,6 +5,7 @@ CornerCalendar 是常驻 Windows 任务栏托盘的日历工具：托盘图标�
 本手册覆盖：托盘与主面板的每个交互、两个弹出窗口（七天天气、日期详情）、设置窗口九个分类的每一项。
 
 
+
 ## 一、托盘跑者
 
 ![托盘跑者](https://raw.giteeusercontent.com/LuckBUBU/CornerCalendar/raw/master/Resource/托盘跑者.png "托盘跑者")
@@ -107,7 +108,7 @@ CornerCalendar 是常驻 Windows 任务栏托盘的日历工具：托盘图标�
    - 标题：`yyyy年M月d日 星期x`，非今天时右侧标注"N 天前 / N 天后"。
    - 农历月、农历日（彩色区分）。
    - 法定节假日 / 调休补班 / 周末休息 状态行。
-   - *`宜` / `忌` 两枚圆形徽章 + 黄历宜忌事项（数据缺失时显示"暂无数据"）。
+   - `宜` / `忌` 两枚圆形徽章 + 黄历宜忌事项（数据缺失时显示"暂无数据"）。
 
 ![日期详情窗口](https://raw.giteeusercontent.com/LuckBUBU/CornerCalendar/raw/master/Resource/日期详情窗口.png "日期详情窗口")
 
