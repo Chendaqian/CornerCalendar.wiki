@@ -4,6 +4,7 @@ CornerCalendar 是常驻 Windows 任务栏托盘的日历工具：托盘图标�
 
 本手册覆盖：托盘与主面板的每个交互、两个弹出窗口（七天天气、日期详情）、设置窗口九个分类的每一项。
 
+<img width="1672" height="941" alt="CornerCalendar桌面日历展示" src="https://github.com/user-attachments/assets/cde7b5bd-2bd4-4b32-8fd4-0b52b7cfbcbb" />
 
 
 ## 一、托盘跑者
