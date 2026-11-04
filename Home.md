@@ -7,6 +7,15 @@ CornerCalendar 是常驻 Windows 任务栏托盘的日历工具：托盘图标�
 <img width="1672" height="941" alt="CornerCalendar桌面日历展示" src="https://github.com/user-attachments/assets/cde7b5bd-2bd4-4b32-8fd4-0b52b7cfbcbb" />
 
 
+项目主页：https://github.com/Chendaqian/CornerCalendar
+使用说明：https://github.com/Chendaqian/CornerCalendar/wiki
+英文文绍：https://github.com/Chendaqian/CornerCalendar/blob/master/README.md
+中文介绍：https://github.com/Chendaqian/CornerCalendar/blob/master/README_zh.md
+下载地址：https://github.com/Chendaqian/CornerCalendar/releases
+> self-contained：包含 .NET 运行时
+> framework：需要安装 .NET 8 Desktop Runtime。
+
+
 ## 一、托盘跑者
 
 ![托盘跑者](https://raw.giteeusercontent.com/LuckBUBU/CornerCalendar/raw/master/Resource/托盘跑者.png "托盘跑者")
